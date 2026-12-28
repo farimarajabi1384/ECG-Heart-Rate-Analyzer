@@ -1,0 +1,53 @@
+========== ECG Analysis Report ==========
+Record ID: Record 4
+Input File: patient_data/patient_004_fast.csv
+Sampling Rate: 250.0 Hz
+Minimum Peak Distance: 0.2 seconds
+
+========== R Peak Analysis ==========
+Detected R Peaks: [200, 365, 528, 695, 855, 1020, 1182, 1350, 1515, 1675, 1838, 2002, 2165, 2332, 2492, 2658, 2820, 2988, 3153, 3315, 3475]
+Number of R Peaks: 21
+Rejected Peaks: 21
+
+========== RR Interval Analysis ==========
+RR Intervals: [0.66, 0.652, 0.668, 0.64, 0.66, 0.648, 0.672, 0.66, 0.64, 0.652, 0.656, 0.652, 0.668, 0.64, 0.664, 0.648, 0.672, 0.66, 0.648, 0.64]
+Sorted RR Intervals: [0.64, 0.64, 0.64, 0.64, 0.648, 0.648, 0.648, 0.652, 0.652, 0.652, 0.656, 0.66, 0.66, 0.66, 0.66, 0.664, 0.668, 0.668, 0.672, 0.672]
+Mean RR: 0.655 seconds
+Minimum RR: 0.640 seconds
+Maximum RR: 0.672 seconds
+
+========== Missing Beat Analysis ==========
+No suspicious RR intervals detected.
+
+========== Heart Rate Analysis ==========
+Heart Rates: [90.9090909090909, 92.02453987730061, 89.82035928143712, 93.75, 90.9090909090909, 92.5925925925926, 89.28571428571428, 90.9090909090909, 93.75, 92.02453987730061, 91.46341463414633, 92.02453987730061, 89.82035928143712, 93.75, 90.36144578313252, 92.5925925925926, 89.28571428571428, 90.9090909090909, 92.5925925925926, 93.75]
+Mean HR: 91.63 BPM
+Minimum HR: 89.29 BPM
+Maximum HR: 93.75 BPM
+HR STD: 1.46 BPM
+
+========== Heart Rate Status ==========
+Heart Rate 1: 90.91 BPM - Within Reference Range
+Heart Rate 2: 92.02 BPM - Within Reference Range
+Heart Rate 3: 89.82 BPM - Within Reference Range
+Heart Rate 4: 93.75 BPM - Within Reference Range
+Heart Rate 5: 90.91 BPM - Within Reference Range
+Heart Rate 6: 92.59 BPM - Within Reference Range
+Heart Rate 7: 89.29 BPM - Within Reference Range
+Heart Rate 8: 90.91 BPM - Within Reference Range
+Heart Rate 9: 93.75 BPM - Within Reference Range
+Heart Rate 10: 92.02 BPM - Within Reference Range
+Heart Rate 11: 91.46 BPM - Within Reference Range
+Heart Rate 12: 92.02 BPM - Within Reference Range
+Heart Rate 13: 89.82 BPM - Within Reference Range
+Heart Rate 14: 93.75 BPM - Within Reference Range
+Heart Rate 15: 90.36 BPM - Within Reference Range
+Heart Rate 16: 92.59 BPM - Within Reference Range
+Heart Rate 17: 89.29 BPM - Within Reference Range
+Heart Rate 18: 90.91 BPM - Within Reference Range
+Heart Rate 19: 92.59 BPM - Within Reference Range
+Heart Rate 20: 93.75 BPM - Within Reference Range
+
+========== HRV Analysis ==========
+SDNN: 10.42 ms
+RMSSD: 17.39 ms

@@ -1,0 +1,48 @@
+========== ECG Analysis Report ==========
+Record ID: Record 1
+Input File: patient_data/patient_001_regular.csv
+Sampling Rate: 250.0 Hz
+Minimum Peak Distance: 0.2 seconds
+
+========== R Peak Analysis ==========
+Detected R Peaks: [200, 412, 622, 837, 1050, 1260, 1475, 1687, 1897, 2112, 2325, 2535, 2750, 2962, 3172, 3387]
+Number of R Peaks: 16
+Rejected Peaks: 16
+
+========== RR Interval Analysis ==========
+RR Intervals: [0.848, 0.84, 0.86, 0.852, 0.84, 0.86, 0.848, 0.84, 0.86, 0.852, 0.84, 0.86, 0.848, 0.84, 0.86]
+Sorted RR Intervals: [0.84, 0.84, 0.84, 0.84, 0.84, 0.848, 0.848, 0.848, 0.852, 0.852, 0.86, 0.86, 0.86, 0.86, 0.86]
+Mean RR: 0.850 seconds
+Minimum RR: 0.840 seconds
+Maximum RR: 0.860 seconds
+
+========== Missing Beat Analysis ==========
+No suspicious RR intervals detected.
+
+========== Heart Rate Analysis ==========
+Heart Rates: [70.75471698113208, 71.42857142857143, 69.76744186046511, 70.4225352112676, 71.42857142857143, 69.76744186046511, 70.75471698113208, 71.42857142857143, 69.76744186046511, 70.4225352112676, 71.42857142857143, 69.76744186046511, 70.75471698113208, 71.42857142857143, 69.76744186046511]
+Mean HR: 70.61 BPM
+Minimum HR: 69.77 BPM
+Maximum HR: 71.43 BPM
+HR STD: 0.68 BPM
+
+========== Heart Rate Status ==========
+Heart Rate 1: 70.75 BPM - Within Reference Range
+Heart Rate 2: 71.43 BPM - Within Reference Range
+Heart Rate 3: 69.77 BPM - Within Reference Range
+Heart Rate 4: 70.42 BPM - Within Reference Range
+Heart Rate 5: 71.43 BPM - Within Reference Range
+Heart Rate 6: 69.77 BPM - Within Reference Range
+Heart Rate 7: 70.75 BPM - Within Reference Range
+Heart Rate 8: 71.43 BPM - Within Reference Range
+Heart Rate 9: 69.77 BPM - Within Reference Range
+Heart Rate 10: 70.42 BPM - Within Reference Range
+Heart Rate 11: 71.43 BPM - Within Reference Range
+Heart Rate 12: 69.77 BPM - Within Reference Range
+Heart Rate 13: 70.75 BPM - Within Reference Range
+Heart Rate 14: 71.43 BPM - Within Reference Range
+Heart Rate 15: 69.77 BPM - Within Reference Range
+
+========== HRV Analysis ==========
+SDNN: 8.25 ms
+RMSSD: 14.38 ms

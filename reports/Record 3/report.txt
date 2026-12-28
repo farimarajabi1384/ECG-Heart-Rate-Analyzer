@@ -1,0 +1,45 @@
+========== ECG Analysis Report ==========
+Record ID: Record 3
+Input File: patient_data/patient_003_slow.csv
+Sampling Rate: 250.0 Hz
+Minimum Peak Distance: 0.2 seconds
+
+========== R Peak Analysis ==========
+Detected R Peaks: [200, 462, 718, 988, 1248, 1513, 1770, 2038, 2300, 2560, 2825, 3080, 3350]
+Number of R Peaks: 13
+Rejected Peaks: 13
+
+========== RR Interval Analysis ==========
+RR Intervals: [1.048, 1.024, 1.08, 1.04, 1.06, 1.028, 1.072, 1.048, 1.04, 1.06, 1.02, 1.08]
+Sorted RR Intervals: [1.02, 1.024, 1.028, 1.04, 1.04, 1.048, 1.048, 1.06, 1.06, 1.072, 1.08, 1.08]
+Mean RR: 1.050 seconds
+Minimum RR: 1.020 seconds
+Maximum RR: 1.080 seconds
+
+========== Missing Beat Analysis ==========
+No suspicious RR intervals detected.
+
+========== Heart Rate Analysis ==========
+Heart Rates: [57.25190839694656, 58.59375, 55.55555555555555, 57.69230769230769, 56.60377358490566, 58.36575875486381, 55.97014925373134, 57.25190839694656, 57.69230769230769, 56.60377358490566, 58.8235294117647, 55.55555555555555]
+Mean HR: 57.16 BPM
+Minimum HR: 55.56 BPM
+Maximum HR: 58.82 BPM
+HR STD: 1.08 BPM
+
+========== Heart Rate Status ==========
+Heart Rate 1: 57.25 BPM - Outside Reference Range
+Heart Rate 2: 58.59 BPM - Outside Reference Range
+Heart Rate 3: 55.56 BPM - Outside Reference Range
+Heart Rate 4: 57.69 BPM - Outside Reference Range
+Heart Rate 5: 56.60 BPM - Outside Reference Range
+Heart Rate 6: 58.37 BPM - Outside Reference Range
+Heart Rate 7: 55.97 BPM - Outside Reference Range
+Heart Rate 8: 57.25 BPM - Outside Reference Range
+Heart Rate 9: 57.69 BPM - Outside Reference Range
+Heart Rate 10: 56.60 BPM - Outside Reference Range
+Heart Rate 11: 58.82 BPM - Outside Reference Range
+Heart Rate 12: 55.56 BPM - Outside Reference Range
+
+========== HRV Analysis ==========
+SDNN: 19.90 ms
+RMSSD: 36.82 ms

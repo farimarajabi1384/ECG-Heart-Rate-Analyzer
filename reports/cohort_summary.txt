@@ -1,0 +1,14 @@
+========== Cohort Summary ==========
+Number Of Records: 4
+Average Mean HR: 72.04 BPM
+Average Mean SDNN: 31.04 ms
+Average RMSSD: 56.46 ms
+====================================
+
+========== Patient Records ==========
+Record ID   Mean HR     Min HR      Max HR      HR STD      SDNN (ms)   RMSSD (ms)  
+------------------------------------------------------------------------------------
+Record 1    70.61       69.77       71.43       0.68        8.25        14.38       
+Record 2    68.77       57.25       78.95       6.49        85.59       157.24      
+Record 3    57.16       55.56       58.82       1.08        19.90       36.82       
+Record 4    91.63       89.29       93.75       1.46        10.42       17.39       
